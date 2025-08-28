@@ -1,0 +1,72 @@
+<!DOCTYPE html>  
+<html lang="es">  
+<head>  
+  <meta charset="UTF-8" />  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>  
+  <title>Quizzly - App educativa</title>  
+  <link rel="stylesheet" href="styles.css" />  
+</head>  
+<body>  
+  <div class="app-container">  
+    <!-- Pantalla de registro -->  
+    <section id="registroCard" class="card">  
+      <h1>Quizzly</h1>  
+      <h2>Registro de estudiante</h2>  
+      <div class="row">  
+        <label for="nombre">Nombre</label>  
+        <input type="text" id="nombre" placeholder="Ingresa tu nombre" />  
+      </div>  
+      <div class="row">  
+        <label for="grado">Grado</label>  
+        <select id="grado">  
+          <option value="">Selecciona tu grado</option>  
+          <option value="primaria">Primaria</option>  
+          <option value="secundaria">Secundaria</option>  
+        </select>  
+      </div>  
+      <div class="row inline" style="margin-top:8px;">  
+        <button id="btnGuardar">Guardar</button>  
+        <button id="btnContinuar" disabled>Continuar</button>  
+      </div>  
+      <p class="muted">Bienvenido a Quizzly. Tu progreso se guardará en tu dispositivo.</p>  
+    </section>  
+
+    <!-- Pantalla de selección de materias y tema -->  
+    <section id="menuCard" class="card" style="display:none;">  
+      <h2>Elige tus materias y temas</h2>  
+
+      <!-- HUD de progreso y monedas -->  
+      <div class="hud">  
+        <div class="left">  
+          <span class="badge" id="monedas">💰 0</span>  
+          <span class="badge" id="hojas">🍃 0</span>  
+          <span class="badge" id="estrellas">⭐ 0</span>  
+          <span class="badge" id="plumas">🪶 0</span>  
+        </div>  
+        <div class="right">  
+          <button id="modoTodoNadaBtn" class="chip">Modo Todo o Nada</button>  
+        </div>  
+      </div>  
+
+      <div class="section-block">  
+        <h3>Materia principal</h3>  
+        <div id="materiasPrimaria" class="materia-grid"></div>  
+      </div>  
+
+      <div class="section-block">  
+        <h3>Materias secundarias</h3>  
+        <div id="materiasSecundaria" class="materia-grid"></div>  
+      </div>  
+
+      <button id="startQuiz" disabled>Comenzar Quiz</button>  
+    </section>  
+
+    <!-- Sección de preguntas (modo 3D) -->  
+    <section id="quizCard" class="card" style="display:none;">  
+      <div class="hud">  
+        <div class="left">  
+          <span class="badge" id="nivelActual">Nivel: 1</span>  
+          <span class="badge" id="vida">Vidas: ∞</span>  
+        </div>  
+        <div class="right">  
+          <button id="salirQuiz" class
